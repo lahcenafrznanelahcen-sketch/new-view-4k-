@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>NEW VIEW 4K | Votre divertissement, en haute définition</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10233a;--text:#f4f8ff;--muted:#a8b8ce;--cyan:#4de1f2;--blue:#4b8cff;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#142c4b 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:1.2px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),var(--blue));display:grid;place-items:center;color:#07111f;font-weight:1000;font-size:19px;box-shadow:0 8px 28px #4de1f233}
+.brand small{display:block;font-size:10px;color:var(--cyan);letter-spacing:3px;margin-top:2px}
+.links{display:flex;gap:26px;color:var(--muted);font-size:14px}.links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;background:linear-gradient(120deg,var(--cyan),#7cafff);color:#06111e;font-weight:800;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.outline{background:transparent;color:white;border:1px solid var(--line)}
+.hero{padding:86px 0 64px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px}
+.eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.03;letter-spacing:-2.5px;margin:20px 0}h1 span{background:linear-gradient(90deg,var(--cyan),#93baff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.micro{margin-top:20px;font-size:12px;color:#8195ae}
+.visual{position:relative;min-height:380px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#142b45,#091522 70%);overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 90px #0005}
+.visual:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#4de1f21a;filter:blur(5px)}
+.screen{position:relative;width:78%;aspect-ratio:16/10;border:8px solid #17263a;border-radius:18px;background:linear-gradient(135deg,#102c4c,#0c1727 55%,#1a3d59);box-shadow:0 20px 50px #0008;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.screen:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#ffffff08 50%,transparent 65%);pointer-events:none}
+.screen .big{font-size:clamp(32px,5vw,56px);font-weight:1000;letter-spacing:3px}.screen .big b{color:var(--cyan)}.screen p{color:#b9cbe0;font-size:12px;letter-spacing:3px}
+.float{position:absolute;bottom:35px;right:22px;background:#0b1828;border:1px solid var(--line);padding:13px 16px;border-radius:14px;font-size:13px;color:#cfe4f9;box-shadow:0 12px 30px #0004}
+section{padding:64px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:12px 0}.section-head p{color:var(--muted);line-height:1.7}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.plan,.faq{background:linear-gradient(145deg,#102139,#0b1727);border:1px solid var(--line);border-radius:20px;padding:24px}.ico{width:44px;height:44px;border-radius:13px;background:#4de1f21a;color:var(--cyan);display:grid;place-items:center;font-size:22px;margin-bottom:18px}.feature h3{margin:0 0 10px}.feature p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.plan{position:relative}.plan.popular{border-color:#4de1f266;box-shadow:0 0 0 1px #4de1f222,0 22px 60px #0002}.tag{position:absolute;top:18px;right:18px;font-size:10px;letter-spacing:1px;color:#06111e;background:var(--cyan);padding:6px 9px;border-radius:99px;font-weight:900}.plan h3{font-size:21px;margin:0 0 8px}.plan .desc{font-size:13px;color:var(--muted);min-height:40px}.price{font-size:35px;font-weight:900;margin:20px 0 4px}.price small{font-size:13px;color:var(--muted);font-weight:500}.plan ul{list-style:none;padding:0;margin:22px 0;color:#c3d1e2;font-size:14px;line-height:2.2}.plan li:before{content:"✓";color:var(--cyan);margin-right:10px;font-weight:900}.plan .btn{width:100%}.note{text-align:center;color:#8195ae;font-size:12px;margin-top:18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{padding:22px;border:1px solid var(--line);border-radius:18px;background:#0b1828}.num{color:var(--cyan);font-weight:900;letter-spacing:2px;font-size:12px}.step h3{margin:12px 0 8px}.step p{color:var(--muted);font-size:14px;line-height:1.7;margin:0}
+.faqs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq h3{font-size:16px;margin:0 0 10px}.faq p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}
+.cta{padding:38px;border-radius:26px;border:1px solid #4de1f233;background:linear-gradient(120deg,#10334b,#11213a);display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font-size:clamp(25px,4vw,38px);margin:0 0 10px}.cta p{color:var(--muted);margin:0;line-height:1.7}
+footer{padding:30px 0;border-top:1px solid var(--line);color:#8195ae;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none}.hero{grid-template-columns:1fr;padding-top:58px}.visual{min-height:300px}.features,.pricing,.steps{grid-template-columns:1fr}.faqs{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start}.plan .desc{min-height:0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">N</span><span>NEW VIEW<small>4K EXPERIENCE</small></span></a>
+<nav class="links"><a href="#avantages">Avantages</a><a href="#offres">Offres</a><a href="#activation">Activation</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#offres">Voir les offres</a>
+</div></header>
+<main>
+<div class="wrap hero">
+<div><div class="eyebrow"><span class="dot"></span> Une expérience nouvelle</div>
+<h1>Le divertissement<br><span>en grand.</span></h1>
+<p class="lead">Découvrez une expérience de streaming pensée pour votre écran, avec une image nette, une navigation simple et une assistance à votre écoute.</p>
+<div class="actions"><a class="btn" href="#offres">Découvrir les abonnements →</a><a class="btn outline" href="#activation">Comment ça marche</a></div>
+<div class="micro">Compatible avec les appareils et applications pris en charge.</div>
+</div>
+<div class="visual"><div class="screen"><div class="big">NEW <b>VIEW</b></div><p>YOUR SCREEN. YOUR EXPERIENCE.</p><span class="btn" style="padding:9px 14px;font-size:12px">4K READY*</span></div><div class="float">✦ Qualité & simplicité</div></div>
+</div>
+<section id="avantages"><div class="wrap">
+<div class="section-head"><div class="eyebrow"><span class="dot"></span> Pourquoi New View 4K</div><h2>Une expérience pensée pour vous</h2><p>Tout ce qu'il faut pour profiter de votre service simplement, depuis votre appareil préféré.</p></div>
+<div class="features">
+<div class="feature"><div class="ico">▣</div><h3>Image haute qualité</h3><p>Profitez de la qualité disponible selon votre connexion, votre appareil et le contenu.</p></div>
+<div class="feature"><div class="ico">⌁</div><h3>Configuration facile</h3><p>Des étapes claires pour démarrer sur un appareil compatible.</p></div>
+<div class="feature"><div class="ico">☏</div><h3>Assistance dédiée</h3><p>Besoin d'aide ? Contactez-nous pour obtenir un accompagnement à l'installation.</p></div>
+</div></div></section>
+<section id="offres"><div class="wrap">
+<div class="section-head"><div class="eyebrow"><span class="dot"></span> Nos abonnements</div><h2>Choisissez votre formule</h2><p>Des formules flexibles selon vos besoins. Les prix ci-dessous sont des exemples à personnaliser.</p></div>
+<div class="pricing">
+<div class="plan"><h3>Essentiel</h3><div class="desc">Pour découvrir le service</div><div class="price">XX <small>MAD / mois</small></div><ul><li>Accès au service</li><li>1 appareil compatible</li><li>Assistance de démarrage</li></ul><a class="btn outline order" href="#">Choisir Essentiel</a></div>
+<div class="plan popular"><span class="tag">POPULAIRE</span><h3>Confort</h3><div class="desc">Pour une expérience complète</div><div class="price">XX <small>MAD / 3 mois</small></div><ul><li>Accès au service</li><li>Jusqu'à 2 appareils*</li><li>Assistance prioritaire</li></ul><a class="btn order" href="#">Choisir Confort</a></div>
+<div class="plan"><h3>Premium</h3><div class="desc">Pour une durée prolongée</div><div class="price">XX <small>MAD / 12 mois</small></div><ul><li>Accès au service</li><li>Configuration accompagnée</li><li>Support client</li></ul><a class="btn outline order" href="#">Choisir Premium</a></div>
+</div><div class="note">* Selon les conditions de votre abonnement. Remplacez les prix et caractéristiques avant publication.</div>
+</div></section>
+<section id="activation"><div class="wrap">
+<div class="section-head"><div class="eyebrow"><span class="dot"></span> Démarrage rapide</div><h2>Prêt en quelques étapes</h2><p>Un parcours simple, de la demande à la première utilisation.</p></div>
+<div class="steps"><div class="step"><div class="num">ÉTAPE 01</div><h3>Choisissez votre formule</h3><p>Sélectionnez l'abonnement qui correspond à vos besoins et à vos appareils.</p></div><div class="step"><div class="num">ÉTAPE 02</div><h3>Contactez-nous</h3><p>Confirmez les détails et vérifiez la compatibilité de votre équipement.</p></div><div class="step"><div class="num">ÉTAPE 03</div><h3>Recevez l'aide</h3><p>Suivez les instructions de configuration et contactez le support si nécessaire.</p></div></div>
+</div></section>
+<section id="faq"><div class="wrap">
+<div class="section-head"><div class="eyebrow"><span class="dot"></span> Questions fréquentes</div><h2>Vous voulez en savoir plus ?</h2></div>
+<div class="faqs"><div class="faq"><h3>Quels appareils sont compatibles ?</h3><p>La compatibilité dépend de l'application et de l'appareil. Contactez-nous avant l'achat pour vérifier votre modèle.</p></div><div class="faq"><h3>Une connexion internet est-elle nécessaire ?</h3><p>Oui, une connexion stable est nécessaire. La qualité de lecture dépend notamment de votre débit.</p></div><div class="faq"><h3>Comment demander un abonnement ?</h3><p>Utilisez le bouton WhatsApp pour nous contacter et préciser la formule souhaitée.</p></div><div class="faq"><h3>Comment obtenir de l'assistance ?</h3><p>Écrivez-nous avec votre appareil et une description du problème pour être guidé.</p></div></div>
+</div></section>
+<section><div class="wrap"><div class="cta"><div><h2>On vous aide à démarrer ?</h2><p>Contactez New View 4K pour vérifier votre appareil et choisir votre formule.</p></div><a class="btn contact" href="#">Contacter sur WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> NEW VIEW 4K. Tous droits réservés.</span><span>Service soumis aux conditions applicables et aux droits de diffusion des contenus.</span></div></footer>
+<script>
+const WHATSAPP_NUMBER = "212628579293"; // Remplacez par votre numéro WhatsApp, sans + ni espaces.
+const msg = "Bonjour New View 4K, je souhaite des informations sur vos abonnements.";
+document.querySelectorAll(".contact,.order").forEach((el)=>{
+  const label=el.classList.contains("order") ? el.textContent.trim() : "";
+  const text=label ? `Bonjour New View 4K, je souhaite choisir la formule ${label}.` : msg;
+  el.href=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  el.target="_blank"; el.rel="noopener";
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
